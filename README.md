@@ -4,9 +4,9 @@ Computer Science student at TU Berlin focusing on full-stack web/mobile applicat
 
 ---
 
-### Selected Projects
+## Selected Projects
 
-#### [afghan-kultur.de](https://afghan-kultur.de) & [Sada-e-Naw](https://sada-e-naw.com) *(Production · Private Repo)*
+### [afghan-kultur.de](https://afghan-kultur.de) & [Sada-e-Naw](https://sada-e-naw.com) *(Production · Private Repo)*
 Bilingual German (`LTR`) and Dari (`RTL`) web platform and media archive for *Afghanisches Kommunikations- und Kulturzentrum e.V.*
 - **Stack:** Nuxt 4, Vue 3, TypeScript, Tailwind CSS, Nuxt Content v3, Sveltia CMS, Cloudflare Workers
 - **Engineering Highlights:**
@@ -15,19 +15,19 @@ Bilingual German (`LTR`) and Dari (`RTL`) web platform and media archive for *Af
   - Zero-tracking, SSR-safe GDPR consent guard for third-party embeds and Single Source of Truth content schemas
   - Companion public OAuth worker: [`seardex/sveltia-cms-auth`](https://github.com/seardex/sveltia-cms-auth)
 
-#### Apple Health Analytics Dashboard *(Personal · Private Repo)*
+### Apple Health Analytics Dashboard *(Personal · Private Repo)*
 High-performance local analytics dashboard built to ingest and interactively query 8.5M+ Apple Health XML records without browser bottlenecks.
 - **Stack:** Python, DuckDB, SQLite, FastAPI, Vue 3, Vuetify, TradingView Lightweight Charts
 - **Engineering Highlights:** Streaming XML ingestion into analytical DuckDB storage with low-latency FastAPI aggregation endpoints and interactive time-series visualization.
 
-#### telc Deutsch B2 Trainer *(Android & Web · Private Repo)*
+### telc Deutsch B2 Trainer *(Android & Web · Private Repo)*
 Offline-first language learning application built for real-world exam preparation on Android tablets.
 - **Stack:** Vue 3, Vuetify, Pinia, Capacitor, Dexie.js (IndexedDB), Python (spaCy, Ollama)
 - **Engineering Highlights:** Interactive B2 exercises, spaced-repetition *Der/Die/Das* trainer, offline telemetry logging, signed APK updates, and a ~4,400-word German–Persian dictionary compiled via a local NLP/LLM pipeline.
 
 ---
 
-### Core Stack
+## Core Stack
 
 | Area | Technologies |
 | :--- | :--- |
