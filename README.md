@@ -20,10 +20,10 @@ High-performance local analytics dashboard built to ingest and interactively que
 - **Stack:** Python, DuckDB, SQLite, FastAPI, Vue 3, Vuetify, TradingView Lightweight Charts
 - **Engineering Highlights:** Streaming XML ingestion into analytical DuckDB storage with low-latency FastAPI aggregation endpoints and interactive time-series visualization.
 
-### telc Deutsch B2 Trainer *(Android & Web · Private Repo)*
-Offline-first language learning application built for real-world exam preparation on Android tablets.
+### Offline-First Language Learning App *(Android & Web · Private Repo)*
+Cross-platform language learning application engineered for fully offline mobile and web use.
 - **Stack:** Vue 3, Vuetify, Pinia, Capacitor, Dexie.js (IndexedDB), Python (spaCy, Ollama)
-- **Engineering Highlights:** Interactive B2 exercises, spaced-repetition *Der/Die/Das* trainer, offline telemetry logging, signed APK updates, and a ~4,400-word German–Persian dictionary compiled via a local NLP/LLM pipeline.
+- **Engineering Highlights:** Client-side spaced-repetition engine backed by IndexedDB, interactive exercise modules, offline telemetry logging, in-app signed APK auto-updates, and a ~4,400-entry multilingual dictionary compiled via a local NLP/LLM data pipeline.
 
 ---
 
